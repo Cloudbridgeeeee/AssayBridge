@@ -1,0 +1,34 @@
+/* Brand tokens for AssayBridge. Ore brown and assay gold.
+   Generated from the theme in src/config/business.ts. */
+@theme {
+  --font-display: "Red Hat Display", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Red Hat Display", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-canvas: #130f0f;
+  --color-surface: #1f1b1b;
+  --color-raised: #282525;
+  --color-ink: #fdf8f1;
+  --color-soft: #b7b2ad;
+  --color-faint: #817d79;
+  --color-line: #ffffff;
+  --color-accent: #e09f3e;
+  --color-accent2: #ecc387;
+  --color-accent3: #503a1d;
+  --color-mint: #2c2015;
+  --color-deep: #0b0909;
+  --color-on-accent: #130f0f;
+  --color-good: #3fcf8e;
+  --color-warn: #f2b445;
+  --color-bad: #ff6b6b;
+
+  --radius-card: 22px;
+  --radius-ctl: 12px;
+  --radius-btn: 999px;
+}
+
+:root {
+  color-scheme: dark;
+  --display-weight: 650;
+  --display-tracking: -0.035em;
+}

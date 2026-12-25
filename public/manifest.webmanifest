@@ -1,0 +1,16 @@
+{
+  "name": "AssayBridge",
+  "short_name": "AssayBridge",
+  "description": "Mining sample interpretation software that reconciles assay certificates, geological logs and sampling records, detects inconsistencies, relates results to their geological context and highlights areas that warrant further expert investigation, so exploration teams can trust their data before they interpret it.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#130f0f",
+  "theme_color": "#130f0f",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
